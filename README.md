@@ -99,6 +99,4 @@ Important caveats to understand before using the AI Jury Panel:
 •	API cost: Each submission makes 20 API calls; consider this for high-volume use.
 •	No memory: Each report is analyzed fresh; the system has no recall of prior cases.
 
-10. Credits
-Built by a user of Claude.ai using the Claude Sonnet 4.6 model and the Anthropic API. The AI Jury Panel concept and implementation were designed in a single conversation with Claude. Anthropic does not endorse any specific verdict or fault determination produced by this tool.
 
